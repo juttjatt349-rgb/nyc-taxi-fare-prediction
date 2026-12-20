@@ -1,0 +1,23 @@
+# Dataset files
+*.csv
+*.tgz
+*.tar.gz
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Generated model files
+*.pkl
+*.joblib
+
+# IDE files
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
